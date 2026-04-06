@@ -1,0 +1,29 @@
+# macOS
+.DS_Store
+__MACOSX/
+
+# env
+.env
+.env.*
+!.env.example
+
+# python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# database
+*.db
+*.sqlite3
+
+# uploads
+uploads/
+
+# node
+node_modules/
+dist/
+
+# misc
+.idea/
+.vscode/

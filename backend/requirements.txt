@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+sqlalchemy
+psycopg2-binary
+alembic
+python-multipart
+pydantic-settings
+boto3
+openai
+httpx
+passlib[bcrypt]
+PyJWT
+bcrypt
